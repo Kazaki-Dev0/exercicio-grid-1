@@ -1,0 +1,40 @@
+.parent {
+    margin-top: 100px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  gap: 20px; /* adiciona espaçamento igual ao design */
+  height: 1039px;
+  width: 1440px;
+  background-color: #000000;
+  padding: 20px; /* respiro nas bordas */
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;   /* ocupa toda a div */
+  height: 100%;  /* força a imagem a preencher */
+  object-fit: cover; /* mantém proporção e corta excesso */
+  border-radius: 15px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #000000;
+}
+
+/* === Correção das áreas === */
+.div1 { grid-area: 1 / 1 / 3 / 2; }  /* Burger ocupa duas linhas */
+.div2 { grid-area: 1 / 2 / 2 / 3; }
+.div3 { grid-area: 1 / 3 / 2 / 4; }
+.div4 { grid-area: 1 / 4 / 3 / 5; }  /* Special Menu ocupa 2 linhas */
+.div5 { grid-area: 2 / 2 / 4 / 4; }  /* Sales Analytics ocupa 2 colunas e 2 linhas */
+.div6 { grid-area: 3 / 1 / 5 / 2; }  /* Usuário ocupa duas linhas */
+.div7 { grid-area: 4 / 2 / 5 / 3; }
+.div8 { grid-area: 4 / 3 / 5 / 5; }  /* Mapa ocupa largura grande */
+.div9 { grid-area: 3 / 4 / 4 / 5; }
